@@ -15,8 +15,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-	title: "my-better-t-app",
-	description: "my-better-t-app",
+	title: "Syllabi - AI Academic Assistant",
+	description: "Upload your syllabi, let AI handle the chaos. Get stress heatmaps, deadline reminders, and professor vibe checks.",
 };
 
 export default function RootLayout({
